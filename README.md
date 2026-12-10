@@ -7,8 +7,6 @@
 
 Cybersecurity · Application Security · Community
 
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](YOUR_LINKEDIN_URL)
-
 </div>
 
 ---
